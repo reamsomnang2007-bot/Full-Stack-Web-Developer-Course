@@ -1,0 +1,63 @@
+body {
+    background-color : rgb(57, 62, 70);
+}
+.container {
+    width : 70%;
+    margin : auto;
+    text-align: center;
+}
+.dice {
+    text-align: center;
+    display : inline-block;
+}
+h1 {
+    margin : 30px;
+    font-family: "Lobster", cursive;
+    text-shadow : 5px 0 #232931;
+    font-size : 8rem;
+    color : #4ECCA3;
+}
+
+p {
+    font-size : 2rem;
+    font-family : "Indie Flower", cursive;
+    color : #4ECCA3;
+}
+
+img {
+    width : 80%;
+}
+
+footer {
+    margin-top : 5%;
+    color : white;
+    font-family: "Indie Flower", cursive;
+    text-align : center;
+}
+
+@media (max-width : 599px) {
+    .container {
+        width : 100%;
+        margin : 150px auto;
+    }
+    h1 {
+        font-size : 2.5rem;
+    }
+    p {
+        font-size : 2rem;
+        margin : 10px 0;
+    }
+    .dice {
+        margin-top : 100px;
+        width : 35%;
+
+    }
+    img {
+        width : 100%;
+    }
+    footer {
+        margin-top : 15%;
+        font-size : 1.5rem;
+ 
+   }
+}
