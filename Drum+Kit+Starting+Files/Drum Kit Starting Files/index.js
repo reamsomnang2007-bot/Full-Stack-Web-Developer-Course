@@ -46,7 +46,8 @@ for (var i = 0; i < numberOfDrums; i++) {
   document.querySelectorAll("button")[i].addEventListener("click", handleClick);
 }
 
-document.addEventListener("keypress", function(press) {
-    makeSound(press.key);
-});
 
+function getKeyPress(press) {
+    makeSound(press.key);
+}
+document.addEventListener("keypress", getKeyPress);
