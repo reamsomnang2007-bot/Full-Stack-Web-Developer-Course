@@ -39,6 +39,7 @@ function makeSound(key) {
 function handleClick() {
   var buttonInnerHTML = this.innerHTML;
   makeSound(buttonInnerHTML);
+  buttonAnimation(buttonInnerHTML);
 }
 // make code that's happend when i click eacher button
 var numberOfDrums = document.querySelectorAll(".drum").length;
@@ -46,8 +47,16 @@ for (var i = 0; i < numberOfDrums; i++) {
   document.querySelectorAll("button")[i].addEventListener("click", handleClick);
 }
 
-
-function getKeyPress(press) {
+document.addEventListener("keypress", function(press) {
     makeSound(press.key);
+    buttonAnimation(press.key);
+});
+
+function buttonAnimation(currentKey) {
+    var activeButton = document.querySelector("." + currentKey);
+    activeButton.classList.add("pressed");
+    setTimeout(function() {
+        activeButton.classList.remove("pressed");
+    }, 100);
+
 }
-document.addEventListener("keypress", getKeyPress);
